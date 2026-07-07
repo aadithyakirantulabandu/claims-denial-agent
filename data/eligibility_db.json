@@ -1,0 +1,65 @@
+{
+  "PAT-1001": {
+    "patient_id": "PAT-1001",
+    "name": "Jane Doe",
+    "payer": "Anthem BCBS",
+    "plan_id": "PLN-4471",
+    "status": "active",
+    "effective_date": "2024-01-01",
+    "termination_date": null
+  },
+  "PAT-1002": {
+    "patient_id": "PAT-1002",
+    "name": "Marcus Lee",
+    "payer": "UnitedHealthcare",
+    "plan_id": "PLN-2290",
+    "status": "active",
+    "effective_date": "2023-06-15",
+    "termination_date": null
+  },
+  "PAT-1003": {
+    "patient_id": "PAT-1003",
+    "name": "Priya Shah",
+    "payer": "Aetna",
+    "plan_id": "PLN-8834",
+    "status": "inactive",
+    "effective_date": "2022-02-01",
+    "termination_date": "2024-12-31"
+  },
+  "PAT-1004": {
+    "patient_id": "PAT-1004",
+    "name": "Robert Chen",
+    "payer": "Cigna",
+    "plan_id": "PLN-1187",
+    "status": "active",
+    "effective_date": "2024-03-01",
+    "termination_date": null
+  },
+  "PAT-1005": {
+    "patient_id": "PAT-1005",
+    "name": "Alicia Gomez",
+    "payer": "Humana",
+    "plan_id": "PLN-5562",
+    "status": "active",
+    "effective_date": "2021-09-01",
+    "termination_date": null
+  },
+  "PAT-1006": {
+    "patient_id": "PAT-1006",
+    "name": "David Kim",
+    "payer": "Medicare Part B",
+    "plan_id": "PLN-0012",
+    "status": "active",
+    "effective_date": "2020-01-01",
+    "termination_date": null
+  },
+  "PAT-2001": {
+    "patient_id": "PAT-2001",
+    "name": "Sara Ibrahim",
+    "payer": "UnitedHealthcare",
+    "plan_id": "PLN-7701",
+    "status": "active",
+    "effective_date": "2023-01-01",
+    "termination_date": null
+  }
+}

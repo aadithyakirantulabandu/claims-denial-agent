@@ -1,0 +1,82 @@
+[
+  {
+    "claim_id": "CLM-90011",
+    "patient_id": "PAT-1001",
+    "payer": "Anthem BCBS",
+    "cpt_code": "99213",
+    "billed_amount": 150.0,
+    "date_of_service": "2024-11-02",
+    "status": "paid",
+    "denial_code": null
+  },
+  {
+    "claim_id": "CLM-90045",
+    "patient_id": "PAT-1002",
+    "payer": "UnitedHealthcare",
+    "cpt_code": "97110",
+    "billed_amount": 220.0,
+    "date_of_service": "2024-12-19",
+    "status": "denied",
+    "denial_code": "CO-197"
+  },
+  {
+    "claim_id": "CLM-90078",
+    "patient_id": "PAT-1004",
+    "payer": "Cigna",
+    "cpt_code": "20610",
+    "billed_amount": 310.0,
+    "date_of_service": "2025-01-08",
+    "status": "denied",
+    "denial_code": "CO-11"
+  },
+  {
+    "claim_id": "CLM-90102",
+    "patient_id": "PAT-1005",
+    "payer": "Humana",
+    "cpt_code": "80053",
+    "billed_amount": 95.0,
+    "date_of_service": "2025-02-14",
+    "status": "paid",
+    "denial_code": null
+  },
+  {
+    "claim_id": "CLM-90133",
+    "patient_id": "PAT-1006",
+    "payer": "Medicare Part B",
+    "cpt_code": "71046",
+    "billed_amount": 175.0,
+    "date_of_service": "2025-03-01",
+    "status": "denied",
+    "denial_code": "CO-29"
+  },
+  {
+    "claim_id": "CLM-90156",
+    "patient_id": "PAT-1004",
+    "payer": "Cigna",
+    "cpt_code": "20610",
+    "billed_amount": 300.0,
+    "date_of_service": "2024-09-10",
+    "status": "paid",
+    "denial_code": null
+  },
+  {
+    "claim_id": "CLM-90200",
+    "patient_id": "PAT-2001",
+    "payer": "UnitedHealthcare",
+    "cpt_code": "99213",
+    "billed_amount": 150.0,
+    "date_of_service": "2024-08-01",
+    "status": "denied",
+    "denial_code": "CO-16"
+  },
+  {
+    "claim_id": "CLM-90201",
+    "patient_id": "PAT-2001",
+    "payer": "UnitedHealthcare",
+    "cpt_code": "97110",
+    "billed_amount": 220.0,
+    "date_of_service": "2024-09-01",
+    "status": "denied",
+    "denial_code": "CO-197"
+  }
+]

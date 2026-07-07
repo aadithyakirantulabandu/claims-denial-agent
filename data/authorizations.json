@@ -1,0 +1,20 @@
+{
+  "PAT-1002": [
+    {
+      "auth_number": "AUTH-88213",
+      "payer": "UnitedHealthcare",
+      "cpt_code": "97110",
+      "valid_from": "2024-12-01",
+      "valid_to": "2025-06-01"
+    }
+  ],
+  "PAT-1005": [
+    {
+      "auth_number": "AUTH-55210",
+      "payer": "Humana",
+      "cpt_code": "J1885",
+      "valid_from": "2024-11-01",
+      "valid_to": "2025-05-01"
+    }
+  ]
+}

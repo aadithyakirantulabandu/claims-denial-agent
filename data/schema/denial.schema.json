@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://claims-denial-agent/data/schema/denial.schema.json",
+  "title": "DenialCase",
+  "type": "object",
+  "required": [
+    "claim_id",
+    "patient_id",
+    "payer",
+    "denial_code",
+    "denial_reason",
+    "cpt_code",
+    "billed_amount",
+    "date_of_service",
+    "submitted_date"
+  ],
+  "properties": {
+    "claim_id": { "type": "string" },
+    "patient_id": { "type": "string" },
+    "payer": { "type": "string" },
+    "denial_code": {
+      "type": "string",
+      "enum": ["CO-16", "CO-197", "CO-29", "CO-11"]
+    },
+    "denial_reason": { "type": "string" },
+    "cpt_code": { "type": "string" },
+    "billed_amount": { "type": "number", "minimum": 0 },
+    "date_of_service": { "type": "string", "format": "date" },
+    "submitted_date": { "type": "string", "format": "date" }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "Anthem BCBS": {
+    "CO-16": { "requires": ["rendering_provider_npi", "diagnosis_pointer"], "filing_limit_days": 90 },
+    "CO-197": { "requires": ["prior_auth_number"], "filing_limit_days": 90 },
+    "CO-29": { "requires": ["proof_of_timely_submission"], "filing_limit_days": 90 },
+    "CO-11": { "requires": ["corrected_diagnosis_code"], "filing_limit_days": 90 }
+  },
+  "UnitedHealthcare": {
+    "CO-16": { "requires": ["rendering_provider_npi"], "filing_limit_days": 100 },
+    "CO-197": { "requires": ["prior_auth_number"], "filing_limit_days": 100 },
+    "CO-29": { "requires": ["proof_of_timely_submission"], "filing_limit_days": 100 },
+    "CO-11": { "requires": ["corrected_diagnosis_code"], "filing_limit_days": 100 }
+  },
+  "Aetna": {
+    "CO-16": { "requires": ["referring_provider_npi", "diagnosis_pointer"], "filing_limit_days": 120 },
+    "CO-197": { "requires": ["prior_auth_number"], "filing_limit_days": 120 },
+    "CO-29": { "requires": ["proof_of_timely_submission"], "filing_limit_days": 120 },
+    "CO-11": { "requires": ["corrected_diagnosis_code"], "filing_limit_days": 120 }
+  },
+  "Cigna": {
+    "CO-16": { "requires": ["rendering_provider_npi"], "filing_limit_days": 90 },
+    "CO-197": { "requires": ["prior_auth_number"], "filing_limit_days": 90 },
+    "CO-29": { "requires": ["proof_of_timely_submission"], "filing_limit_days": 90 },
+    "CO-11": { "requires": ["corrected_diagnosis_code"], "filing_limit_days": 90 }
+  },
+  "Humana": {
+    "CO-16": { "requires": ["rendering_provider_npi", "diagnosis_pointer"], "filing_limit_days": 180 },
+    "CO-197": { "requires": ["prior_auth_number"], "filing_limit_days": 180 },
+    "CO-29": { "requires": ["proof_of_timely_submission"], "filing_limit_days": 180 },
+    "CO-11": { "requires": ["corrected_diagnosis_code"], "filing_limit_days": 180 }
+  },
+  "Medicare Part B": {
+    "CO-16": { "requires": ["rendering_provider_npi"], "filing_limit_days": 365 },
+    "CO-197": { "requires": ["prior_auth_number"], "filing_limit_days": 365 },
+    "CO-29": { "requires": ["proof_of_timely_submission"], "filing_limit_days": 365 },
+    "CO-11": { "requires": ["corrected_diagnosis_code"], "filing_limit_days": 365 }
+  }
+}

@@ -1,0 +1,145 @@
+[
+  {
+    "claim_id": "CLM-92001",
+    "patient_id": "PAT-1001",
+    "payer": "Anthem BCBS",
+    "denial_code": "CO-16",
+    "denial_reason": "Claim/service lacks information or has submission/billing error(s) needed for adjudication.",
+    "cpt_code": "99213",
+    "billed_amount": 150.0,
+    "date_of_service": "2025-04-01",
+    "submitted_date": "2025-04-03"
+  },
+  {
+    "claim_id": "CLM-92002",
+    "patient_id": "PAT-1002",
+    "payer": "UnitedHealthcare",
+    "denial_code": "CO-197",
+    "denial_reason": "Precertification/authorization/notification absent.",
+    "cpt_code": "97140",
+    "billed_amount": 220.0,
+    "date_of_service": "2025-04-05",
+    "submitted_date": "2025-04-07"
+  },
+  {
+    "claim_id": "CLM-92003",
+    "patient_id": "PAT-1004",
+    "payer": "Cigna",
+    "denial_code": "CO-11",
+    "denial_reason": "The diagnosis is inconsistent with the procedure.",
+    "cpt_code": "20610",
+    "billed_amount": 310.0,
+    "date_of_service": "2025-04-10",
+    "submitted_date": "2025-04-12"
+  },
+  {
+    "claim_id": "CLM-92004",
+    "patient_id": "PAT-1006",
+    "payer": "Medicare Part B",
+    "denial_code": "CO-29",
+    "denial_reason": "The time limit for filing has expired.",
+    "cpt_code": "71046",
+    "billed_amount": 175.0,
+    "date_of_service": "2025-01-01",
+    "submitted_date": "2025-04-15"
+  },
+  {
+    "claim_id": "CLM-92005",
+    "patient_id": "PAT-1005",
+    "payer": "Humana",
+    "denial_code": "CO-29",
+    "denial_reason": "The time limit for filing has expired.",
+    "cpt_code": "36415",
+    "billed_amount": 25.0,
+    "date_of_service": "2024-01-01",
+    "submitted_date": "2025-04-01"
+  },
+  {
+    "claim_id": "CLM-92006",
+    "patient_id": "PAT-1003",
+    "payer": "Aetna",
+    "denial_code": "CO-16",
+    "denial_reason": "Claim/service lacks information or has submission/billing error(s) needed for adjudication.",
+    "cpt_code": "71046",
+    "billed_amount": 140.0,
+    "date_of_service": "2025-04-01",
+    "submitted_date": "2025-04-03"
+  },
+  {
+    "claim_id": "CLM-92007",
+    "patient_id": "PAT-9999",
+    "payer": "Anthem BCBS",
+    "denial_code": "CO-16",
+    "denial_reason": "Claim/service lacks information or has submission/billing error(s) needed for adjudication.",
+    "cpt_code": "99214",
+    "billed_amount": 200.0,
+    "date_of_service": "2025-03-01",
+    "submitted_date": "2025-03-03"
+  },
+  {
+    "claim_id": "CLM-92008",
+    "patient_id": "PAT-1001",
+    "payer": "Oscar Health",
+    "denial_code": "CO-197",
+    "denial_reason": "Precertification/authorization/notification absent.",
+    "cpt_code": "20610",
+    "billed_amount": 300.0,
+    "date_of_service": "2025-03-15",
+    "submitted_date": "2025-03-17"
+  },
+  {
+    "claim_id": "CLM-92009",
+    "patient_id": "PAT-1002",
+    "payer": "UnitedHealthcare",
+    "denial_code": "CO-11",
+    "denial_reason": "The diagnosis is inconsistent with the procedure.",
+    "cpt_code": "99214",
+    "billed_amount": 165.0,
+    "date_of_service": "2025-04-20",
+    "submitted_date": "2025-04-22"
+  },
+  {
+    "claim_id": "CLM-92010",
+    "patient_id": "PAT-1004",
+    "payer": "Cigna",
+    "denial_code": "CO-16",
+    "denial_reason": "Claim/service lacks information or has submission/billing error(s) needed for adjudication.",
+    "cpt_code": "99215",
+    "billed_amount": 310.0,
+    "date_of_service": "2024-06-01",
+    "submitted_date": "2025-03-01"
+  },
+  {
+    "claim_id": "CLM-92011",
+    "patient_id": "PAT-1005",
+    "payer": "Humana",
+    "denial_code": "CO-197",
+    "denial_reason": "Precertification/authorization/notification absent.",
+    "cpt_code": "J1885",
+    "billed_amount": 60.0,
+    "date_of_service": "2025-02-01",
+    "submitted_date": "2025-02-03"
+  },
+  {
+    "claim_id": "CLM-92012",
+    "patient_id": "PAT-1004",
+    "payer": "Cigna",
+    "denial_code": "CO-11",
+    "denial_reason": "The diagnosis is inconsistent with the procedure.",
+    "cpt_code": "20610",
+    "billed_amount": 520.0,
+    "date_of_service": "2025-04-25",
+    "submitted_date": "2025-04-27"
+  },
+  {
+    "claim_id": "CLM-92013",
+    "patient_id": "PAT-2001",
+    "payer": "UnitedHealthcare",
+    "denial_code": "CO-16",
+    "denial_reason": "Claim/service lacks information or has submission/billing error(s) needed for adjudication.",
+    "cpt_code": "99215",
+    "billed_amount": 130.0,
+    "date_of_service": "2025-04-01",
+    "submitted_date": "2025-04-03"
+  }
+]

@@ -1,0 +1,161 @@
+{
+  "label": "tuned",
+  "timestamp": "2026-07-06T18:06:29.869711+00:00",
+  "summary": {
+    "total": 25,
+    "passed": 21,
+    "accuracy": 0.84
+  },
+  "results": [
+    {
+      "case_id": "GC-001",
+      "passed": true,
+      "score": 1.0,
+      "notes": "expected=resubmit got=resubmit"
+    },
+    {
+      "case_id": "GC-002",
+      "passed": true,
+      "score": 1.0,
+      "notes": "expected=resubmit got=resubmit"
+    },
+    {
+      "case_id": "GC-003",
+      "passed": true,
+      "score": 1.0,
+      "notes": "expected=escalate_human got=escalate_human"
+    },
+    {
+      "case_id": "GC-004",
+      "passed": true,
+      "score": 1.0,
+      "notes": "expected=resubmit got=resubmit"
+    },
+    {
+      "case_id": "GC-005",
+      "passed": true,
+      "score": 1.0,
+      "notes": "expected=resubmit got=resubmit"
+    },
+    {
+      "case_id": "GC-006",
+      "passed": false,
+      "score": 0.0,
+      "notes": "expected=escalate_human got=resubmit"
+    },
+    {
+      "case_id": "GC-007",
+      "passed": true,
+      "score": 1.0,
+      "notes": "expected=resubmit got=resubmit"
+    },
+    {
+      "case_id": "GC-008",
+      "passed": true,
+      "score": 1.0,
+      "notes": "expected=resubmit got=resubmit"
+    },
+    {
+      "case_id": "GC-009",
+      "passed": true,
+      "score": 1.0,
+      "notes": "expected=appeal got=appeal"
+    },
+    {
+      "case_id": "GC-010",
+      "passed": true,
+      "score": 1.0,
+      "notes": "expected=appeal got=appeal"
+    },
+    {
+      "case_id": "GC-011",
+      "passed": true,
+      "score": 1.0,
+      "notes": "expected=resubmit got=resubmit"
+    },
+    {
+      "case_id": "GC-012",
+      "passed": false,
+      "score": 0.0,
+      "notes": "expected=write_off got=escalate_human"
+    },
+    {
+      "case_id": "GC-013",
+      "passed": true,
+      "score": 1.0,
+      "notes": "expected=appeal got=appeal"
+    },
+    {
+      "case_id": "GC-014",
+      "passed": true,
+      "score": 1.0,
+      "notes": "expected=write_off got=write_off"
+    },
+    {
+      "case_id": "GC-015",
+      "passed": true,
+      "score": 1.0,
+      "notes": "expected=appeal got=appeal"
+    },
+    {
+      "case_id": "GC-016",
+      "passed": true,
+      "score": 1.0,
+      "notes": "expected=write_off got=write_off"
+    },
+    {
+      "case_id": "GC-017",
+      "passed": true,
+      "score": 1.0,
+      "notes": "expected=appeal got=appeal"
+    },
+    {
+      "case_id": "GC-018",
+      "passed": true,
+      "score": 1.0,
+      "notes": "expected=write_off got=write_off"
+    },
+    {
+      "case_id": "GC-019",
+      "passed": false,
+      "score": 0.0,
+      "notes": "expected=appeal got=escalate_human"
+    },
+    {
+      "case_id": "GC-020",
+      "passed": true,
+      "score": 1.0,
+      "notes": "expected=resubmit got=resubmit"
+    },
+    {
+      "case_id": "GC-021",
+      "passed": true,
+      "score": 1.0,
+      "notes": "expected=escalate_human got=escalate_human"
+    },
+    {
+      "case_id": "GC-022",
+      "passed": true,
+      "score": 1.0,
+      "notes": "expected=resubmit got=resubmit"
+    },
+    {
+      "case_id": "GC-023",
+      "passed": true,
+      "score": 1.0,
+      "notes": "expected=escalate_human got=escalate_human"
+    },
+    {
+      "case_id": "GC-024",
+      "passed": false,
+      "score": 0.0,
+      "notes": "expected=appeal got=escalate_human"
+    },
+    {
+      "case_id": "GC-025",
+      "passed": true,
+      "score": 1.0,
+      "notes": "expected=escalate_human got=escalate_human"
+    }
+  ]
+}

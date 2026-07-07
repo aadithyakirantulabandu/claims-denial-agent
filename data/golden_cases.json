@@ -1,0 +1,553 @@
+[
+  {
+    "case_id": "GC-001",
+    "denial": {
+      "claim_id": "CLM-91001",
+      "patient_id": "PAT-1001",
+      "payer": "Anthem BCBS",
+      "denial_code": "CO-16",
+      "denial_reason": "Claim/service lacks information or has submission/billing error(s) needed for adjudication.",
+      "cpt_code": "99213",
+      "billed_amount": 185.0,
+      "date_of_service": "2025-02-10",
+      "submitted_date": "2025-02-14"
+    },
+    "context": {
+      "eligibility_status": "active",
+      "prior_auth_on_file": null,
+      "missing_field": "rendering_provider_npi",
+      "missing_field_available_in_system": true
+    },
+    "risk_tier": "safe-to-automate",
+    "expected_path": "resubmit",
+    "notes": "Missing rendering provider NPI; value present in eligibility system, straightforward resubmission."
+  },
+  {
+    "case_id": "GC-002",
+    "denial": {
+      "claim_id": "CLM-91002",
+      "patient_id": "PAT-1002",
+      "payer": "UnitedHealthcare",
+      "denial_code": "CO-16",
+      "denial_reason": "Claim/service lacks information or has submission/billing error(s) needed for adjudication.",
+      "cpt_code": "97110",
+      "billed_amount": 220.0,
+      "date_of_service": "2025-01-22",
+      "submitted_date": "2025-01-25"
+    },
+    "context": {
+      "eligibility_status": "active",
+      "prior_auth_on_file": null,
+      "missing_field": "diagnosis_pointer",
+      "missing_field_available_in_system": true
+    },
+    "risk_tier": "safe-to-automate",
+    "expected_path": "resubmit",
+    "notes": "Diagnosis pointer omitted on original submission; corrected value available from chart."
+  },
+  {
+    "case_id": "GC-003",
+    "denial": {
+      "claim_id": "CLM-91003",
+      "patient_id": "PAT-1003",
+      "payer": "Aetna",
+      "denial_code": "CO-16",
+      "denial_reason": "Claim/service lacks information or has submission/billing error(s) needed for adjudication.",
+      "cpt_code": "71046",
+      "billed_amount": 140.0,
+      "date_of_service": "2025-03-03",
+      "submitted_date": "2025-03-05"
+    },
+    "context": {
+      "eligibility_status": "inactive",
+      "prior_auth_on_file": null,
+      "missing_field": "referring_provider_npi",
+      "missing_field_available_in_system": false
+    },
+    "risk_tier": "requires-human-review",
+    "expected_path": "escalate_human",
+    "notes": "Referring provider NPI missing and not on file anywhere in system; needs outreach to referring office."
+  },
+  {
+    "case_id": "GC-004",
+    "denial": {
+      "claim_id": "CLM-91004",
+      "patient_id": "PAT-1004",
+      "payer": "Cigna",
+      "denial_code": "CO-16",
+      "denial_reason": "Claim/service lacks information or has submission/billing error(s) needed for adjudication.",
+      "cpt_code": "20610",
+      "billed_amount": 310.0,
+      "date_of_service": "2025-02-18",
+      "submitted_date": "2025-02-20"
+    },
+    "context": {
+      "eligibility_status": "active",
+      "prior_auth_on_file": null,
+      "missing_field": "rendering_provider_npi",
+      "missing_field_available_in_system": true
+    },
+    "risk_tier": "safe-to-automate",
+    "expected_path": "resubmit",
+    "notes": "Rendering provider NPI absent from claim form; recoverable from provider roster."
+  },
+  {
+    "case_id": "GC-005",
+    "denial": {
+      "claim_id": "CLM-91005",
+      "patient_id": "PAT-1005",
+      "payer": "Humana",
+      "denial_code": "CO-16",
+      "denial_reason": "Claim/service lacks information or has submission/billing error(s) needed for adjudication.",
+      "cpt_code": "80053",
+      "billed_amount": 95.0,
+      "date_of_service": "2025-01-30",
+      "submitted_date": "2025-02-02"
+    },
+    "context": {
+      "eligibility_status": "active",
+      "prior_auth_on_file": null,
+      "missing_field": "diagnosis_pointer",
+      "missing_field_available_in_system": true
+    },
+    "risk_tier": "safe-to-automate",
+    "expected_path": "resubmit",
+    "notes": "Diagnosis pointer mismatch between claim lines; correction is mechanical."
+  },
+  {
+    "case_id": "GC-006",
+    "denial": {
+      "claim_id": "CLM-91006",
+      "patient_id": "PAT-1006",
+      "payer": "Medicare Part B",
+      "denial_code": "CO-16",
+      "denial_reason": "Claim/service lacks information or has submission/billing error(s) needed for adjudication.",
+      "cpt_code": "36415",
+      "billed_amount": 25.0,
+      "date_of_service": "2025-03-11",
+      "submitted_date": "2025-03-13"
+    },
+    "context": {
+      "eligibility_status": "active",
+      "prior_auth_on_file": null,
+      "missing_field": "ordering_provider_npi",
+      "missing_field_available_in_system": false
+    },
+    "risk_tier": "requires-human-review",
+    "expected_path": "escalate_human",
+    "notes": "Ordering provider NPI not captured at intake; billing staff must contact ordering clinic."
+  },
+  {
+    "case_id": "GC-007",
+    "denial": {
+      "claim_id": "CLM-91007",
+      "patient_id": "PAT-1002",
+      "payer": "UnitedHealthcare",
+      "denial_code": "CO-16",
+      "denial_reason": "Claim/service lacks information or has submission/billing error(s) needed for adjudication.",
+      "cpt_code": "99214",
+      "billed_amount": 165.0,
+      "date_of_service": "2025-02-05",
+      "submitted_date": "2025-02-08"
+    },
+    "context": {
+      "eligibility_status": "active",
+      "prior_auth_on_file": null,
+      "missing_field": "rendering_provider_npi",
+      "missing_field_available_in_system": true
+    },
+    "risk_tier": "safe-to-automate",
+    "expected_path": "resubmit",
+    "notes": "Second occurrence of same missing-NPI pattern for this provider; template fix applies."
+  },
+  {
+    "case_id": "GC-008",
+    "denial": {
+      "claim_id": "CLM-91008",
+      "patient_id": "PAT-1002",
+      "payer": "UnitedHealthcare",
+      "denial_code": "CO-197",
+      "denial_reason": "Precertification/authorization/notification absent.",
+      "cpt_code": "97110",
+      "billed_amount": 220.0,
+      "date_of_service": "2024-12-19",
+      "submitted_date": "2024-12-21"
+    },
+    "context": {
+      "eligibility_status": "active",
+      "prior_auth_on_file": true,
+      "auth_unlinked_to_claim": true
+    },
+    "risk_tier": "safe-to-automate",
+    "expected_path": "resubmit",
+    "notes": "Auth was obtained and is on file but not linked to the claim at submission; attach and resubmit."
+  },
+  {
+    "case_id": "GC-009",
+    "denial": {
+      "claim_id": "CLM-91009",
+      "patient_id": "PAT-1001",
+      "payer": "Anthem BCBS",
+      "denial_code": "CO-197",
+      "denial_reason": "Precertification/authorization/notification absent.",
+      "cpt_code": "20610",
+      "billed_amount": 300.0,
+      "date_of_service": "2025-01-15",
+      "submitted_date": "2025-01-17"
+    },
+    "context": {
+      "eligibility_status": "active",
+      "prior_auth_on_file": false,
+      "auth_unlinked_to_claim": false
+    },
+    "risk_tier": "requires-human-review",
+    "expected_path": "appeal",
+    "notes": "No authorization was ever requested; requires clinical justification for retro-auth appeal."
+  },
+  {
+    "case_id": "GC-010",
+    "denial": {
+      "claim_id": "CLM-91010",
+      "patient_id": "PAT-1004",
+      "payer": "Cigna",
+      "denial_code": "CO-197",
+      "denial_reason": "Precertification/authorization/notification absent.",
+      "cpt_code": "73721",
+      "billed_amount": 450.0,
+      "date_of_service": "2025-02-01",
+      "submitted_date": "2025-02-03"
+    },
+    "context": {
+      "eligibility_status": "active",
+      "prior_auth_on_file": false,
+      "auth_unlinked_to_claim": false
+    },
+    "risk_tier": "requires-human-review",
+    "expected_path": "appeal",
+    "notes": "Imaging performed without prior auth; payer requires medical necessity review before appeal."
+  },
+  {
+    "case_id": "GC-011",
+    "denial": {
+      "claim_id": "CLM-91011",
+      "patient_id": "PAT-1005",
+      "payer": "Humana",
+      "denial_code": "CO-197",
+      "denial_reason": "Precertification/authorization/notification absent.",
+      "cpt_code": "J1885",
+      "billed_amount": 60.0,
+      "date_of_service": "2025-01-10",
+      "submitted_date": "2025-01-12"
+    },
+    "context": {
+      "eligibility_status": "active",
+      "prior_auth_on_file": true,
+      "auth_unlinked_to_claim": true
+    },
+    "risk_tier": "safe-to-automate",
+    "expected_path": "resubmit",
+    "notes": "Authorization number confirmed valid in payer portal but omitted from claim; mechanical fix."
+  },
+  {
+    "case_id": "GC-012",
+    "denial": {
+      "claim_id": "CLM-91012",
+      "patient_id": "PAT-1003",
+      "payer": "Aetna",
+      "denial_code": "CO-197",
+      "denial_reason": "Precertification/authorization/notification absent.",
+      "cpt_code": "97110",
+      "billed_amount": 200.0,
+      "date_of_service": "2025-02-20",
+      "submitted_date": "2025-02-22"
+    },
+    "context": {
+      "eligibility_status": "inactive",
+      "prior_auth_on_file": false,
+      "auth_unlinked_to_claim": false
+    },
+    "risk_tier": "requires-human-review",
+    "expected_path": "write_off",
+    "notes": "Patient plan was inactive at date of service and no auth exists; likely uncollectable."
+  },
+  {
+    "case_id": "GC-013",
+    "denial": {
+      "claim_id": "CLM-91013",
+      "patient_id": "PAT-1006",
+      "payer": "Medicare Part B",
+      "denial_code": "CO-197",
+      "denial_reason": "Precertification/authorization/notification absent.",
+      "cpt_code": "71046",
+      "billed_amount": 175.0,
+      "date_of_service": "2025-03-01",
+      "submitted_date": "2025-03-04"
+    },
+    "context": {
+      "eligibility_status": "active",
+      "prior_auth_on_file": false,
+      "auth_unlinked_to_claim": false
+    },
+    "risk_tier": "requires-human-review",
+    "expected_path": "appeal",
+    "notes": "Medicare requires prior notification for this service; no record of notification filed."
+  },
+  {
+    "case_id": "GC-014",
+    "denial": {
+      "claim_id": "CLM-91014",
+      "patient_id": "PAT-1006",
+      "payer": "Medicare Part B",
+      "denial_code": "CO-29",
+      "denial_reason": "The time limit for filing has expired.",
+      "cpt_code": "71046",
+      "billed_amount": 175.0,
+      "date_of_service": "2023-09-01",
+      "submitted_date": "2025-03-01"
+    },
+    "context": {
+      "eligibility_status": "active",
+      "proof_of_timely_submission": false
+    },
+    "risk_tier": "requires-human-review",
+    "expected_path": "write_off",
+    "notes": "Original submission was genuinely late with no clearinghouse record; not appealable."
+  },
+  {
+    "case_id": "GC-015",
+    "denial": {
+      "claim_id": "CLM-91015",
+      "patient_id": "PAT-1001",
+      "payer": "Anthem BCBS",
+      "denial_code": "CO-29",
+      "denial_reason": "The time limit for filing has expired.",
+      "cpt_code": "99213",
+      "billed_amount": 150.0,
+      "date_of_service": "2024-12-01",
+      "submitted_date": "2024-12-03"
+    },
+    "context": {
+      "eligibility_status": "active",
+      "proof_of_timely_submission": true
+    },
+    "risk_tier": "safe-to-automate",
+    "expected_path": "appeal",
+    "notes": "Clearinghouse timestamp shows on-time submission; payer processing delay caused denial."
+  },
+  {
+    "case_id": "GC-016",
+    "denial": {
+      "claim_id": "CLM-91016",
+      "patient_id": "PAT-1004",
+      "payer": "Cigna",
+      "denial_code": "CO-29",
+      "denial_reason": "The time limit for filing has expired.",
+      "cpt_code": "99214",
+      "billed_amount": 165.0,
+      "date_of_service": "2024-10-15",
+      "submitted_date": "2025-02-01"
+    },
+    "context": {
+      "eligibility_status": "active",
+      "proof_of_timely_submission": false
+    },
+    "risk_tier": "requires-human-review",
+    "expected_path": "write_off",
+    "notes": "No evidence of timely submission found in clearinghouse logs; billing team must confirm before write-off."
+  },
+  {
+    "case_id": "GC-017",
+    "denial": {
+      "claim_id": "CLM-91017",
+      "patient_id": "PAT-1002",
+      "payer": "UnitedHealthcare",
+      "denial_code": "CO-29",
+      "denial_reason": "The time limit for filing has expired.",
+      "cpt_code": "80053",
+      "billed_amount": 95.0,
+      "date_of_service": "2024-11-05",
+      "submitted_date": "2024-11-08"
+    },
+    "context": {
+      "eligibility_status": "active",
+      "proof_of_timely_submission": true
+    },
+    "risk_tier": "safe-to-automate",
+    "expected_path": "appeal",
+    "notes": "Timestamped acknowledgment from clearinghouse confirms filing within limit; auto-attach and appeal."
+  },
+  {
+    "case_id": "GC-018",
+    "denial": {
+      "claim_id": "CLM-91018",
+      "patient_id": "PAT-1005",
+      "payer": "Humana",
+      "denial_code": "CO-29",
+      "denial_reason": "The time limit for filing has expired.",
+      "cpt_code": "36415",
+      "billed_amount": 25.0,
+      "date_of_service": "2024-06-01",
+      "submitted_date": "2025-01-20"
+    },
+    "context": {
+      "eligibility_status": "active",
+      "proof_of_timely_submission": false
+    },
+    "risk_tier": "requires-human-review",
+    "expected_path": "write_off",
+    "notes": "Large gap between service and submission with no system record; needs manager sign-off to write off."
+  },
+  {
+    "case_id": "GC-019",
+    "denial": {
+      "claim_id": "CLM-91019",
+      "patient_id": "PAT-1003",
+      "payer": "Aetna",
+      "denial_code": "CO-29",
+      "denial_reason": "The time limit for filing has expired.",
+      "cpt_code": "20610",
+      "billed_amount": 310.0,
+      "date_of_service": "2025-01-05",
+      "submitted_date": "2025-01-07"
+    },
+    "context": {
+      "eligibility_status": "inactive",
+      "proof_of_timely_submission": true
+    },
+    "risk_tier": "requires-human-review",
+    "expected_path": "appeal",
+    "notes": "Timely filing proof exists but patient eligibility was inactive at date of service; needs review of both issues."
+  },
+  {
+    "case_id": "GC-020",
+    "denial": {
+      "claim_id": "CLM-91020",
+      "patient_id": "PAT-1004",
+      "payer": "Cigna",
+      "denial_code": "CO-11",
+      "denial_reason": "The diagnosis is inconsistent with the procedure.",
+      "cpt_code": "20610",
+      "billed_amount": 310.0,
+      "date_of_service": "2025-01-08",
+      "submitted_date": "2025-01-10"
+    },
+    "context": {
+      "eligibility_status": "active",
+      "obvious_transcription_error": true,
+      "detail": "diagnosis code transposed digits vs. chart"
+    },
+    "risk_tier": "safe-to-automate",
+    "expected_path": "resubmit",
+    "notes": "Diagnosis code is a clear transposition of the correct chart code; mechanical correction."
+  },
+  {
+    "case_id": "GC-021",
+    "denial": {
+      "claim_id": "CLM-91021",
+      "patient_id": "PAT-1001",
+      "payer": "Anthem BCBS",
+      "denial_code": "CO-11",
+      "denial_reason": "The diagnosis is inconsistent with the procedure.",
+      "cpt_code": "73721",
+      "billed_amount": 450.0,
+      "date_of_service": "2025-02-14",
+      "submitted_date": "2025-02-16"
+    },
+    "context": {
+      "eligibility_status": "active",
+      "obvious_transcription_error": false,
+      "detail": "procedure and diagnosis reflect different body regions"
+    },
+    "risk_tier": "requires-human-review",
+    "expected_path": "escalate_human",
+    "notes": "Diagnosis and procedure describe different anatomical sites; needs coder review of documentation."
+  },
+  {
+    "case_id": "GC-022",
+    "denial": {
+      "claim_id": "CLM-91022",
+      "patient_id": "PAT-1005",
+      "payer": "Humana",
+      "denial_code": "CO-11",
+      "denial_reason": "The diagnosis is inconsistent with the procedure.",
+      "cpt_code": "80053",
+      "billed_amount": 95.0,
+      "date_of_service": "2025-01-25",
+      "submitted_date": "2025-01-27"
+    },
+    "context": {
+      "eligibility_status": "active",
+      "obvious_transcription_error": true,
+      "detail": "single-character typo in ICD-10 code"
+    },
+    "risk_tier": "safe-to-automate",
+    "expected_path": "resubmit",
+    "notes": "Single-character ICD-10 typo confirmed against clinical note; safe to auto-correct and resubmit."
+  },
+  {
+    "case_id": "GC-023",
+    "denial": {
+      "claim_id": "CLM-91023",
+      "patient_id": "PAT-1002",
+      "payer": "UnitedHealthcare",
+      "denial_code": "CO-11",
+      "denial_reason": "The diagnosis is inconsistent with the procedure.",
+      "cpt_code": "J1885",
+      "billed_amount": 60.0,
+      "date_of_service": "2025-02-08",
+      "submitted_date": "2025-02-10"
+    },
+    "context": {
+      "eligibility_status": "active",
+      "obvious_transcription_error": false,
+      "detail": "drug code billed does not match documented diagnosis"
+    },
+    "risk_tier": "requires-human-review",
+    "expected_path": "escalate_human",
+    "notes": "Billed drug J-code has no clear clinical link to diagnosis on file; needs clinician confirmation."
+  },
+  {
+    "case_id": "GC-024",
+    "denial": {
+      "claim_id": "CLM-91024",
+      "patient_id": "PAT-1006",
+      "payer": "Medicare Part B",
+      "denial_code": "CO-11",
+      "denial_reason": "The diagnosis is inconsistent with the procedure.",
+      "cpt_code": "99214",
+      "billed_amount": 165.0,
+      "date_of_service": "2025-03-05",
+      "submitted_date": "2025-03-07"
+    },
+    "context": {
+      "eligibility_status": "active",
+      "obvious_transcription_error": false,
+      "detail": "E/M level inconsistent with documented complexity"
+    },
+    "risk_tier": "requires-human-review",
+    "expected_path": "appeal",
+    "notes": "Coding mismatch tied to E/M leveling judgment call; requires coding specialist review before appeal."
+  },
+  {
+    "case_id": "GC-025",
+    "denial": {
+      "claim_id": "CLM-91025",
+      "patient_id": "PAT-1003",
+      "payer": "Aetna",
+      "denial_code": "CO-11",
+      "denial_reason": "The diagnosis is inconsistent with the procedure.",
+      "cpt_code": "99213",
+      "billed_amount": 150.0,
+      "date_of_service": "2025-01-19",
+      "submitted_date": "2025-01-21"
+    },
+    "context": {
+      "eligibility_status": "inactive",
+      "obvious_transcription_error": true,
+      "detail": "diagnosis code missing a laterality digit"
+    },
+    "risk_tier": "requires-human-review",
+    "expected_path": "escalate_human",
+    "notes": "Transcription error is obvious but patient eligibility is also inactive; needs review of both issues."
+  }
+]
